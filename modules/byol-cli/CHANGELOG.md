@@ -3,6 +3,17 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## 3.1.39 (2026-12-09)
+
+
+### Bug Fixes
+
+* **deps:** update dependency ws to v8.23.0 [security] ([#977](https://github.com/Swydo/byol/issues/977)) ([e1c2156](https://github.com/Swydo/byol/commit/e1c21563302db3b7e4a83720385a558270e822cd))
+
+
+
+
+
 ## 3.1.38 (2026-10-29)
 
 
